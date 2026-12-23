@@ -19,7 +19,7 @@ from typing import Callable
 
 from localization import _ as _loc
 
-GITHUB_REPO = "dmanucharyan-del/pixie-voice-cursor"
+GITHUB_REPO = "PixieAiAssistant/pixie-voice-cursor"
 RELEASES_PAGE = f"https://github.com/{GITHUB_REPO}/releases/latest"
 LATEST_RELEASE_API = f"https://api.github.com/repos/{GITHUB_REPO}/releases/latest"
 CHECK_TIMEOUT = 5.0

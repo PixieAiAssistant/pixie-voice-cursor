@@ -39,7 +39,7 @@ from config_loader import BASE_DIR
 
 API_BASE = "https://openrouter.ai/api/v1"
 KEYS_PAGE = "https://openrouter.ai/keys"
-REFERER = "https://github.com/dmanucharyan-del/pixie-voice-cursor"
+REFERER = "https://github.com/PixieAiAssistant/pixie-voice-cursor"
 APP_TITLE = "Pixie"
 CREATE_NO_WINDOW = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 REQUEST_TIMEOUT = 300.0          # one chat completion request, seconds

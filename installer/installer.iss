@@ -24,7 +24,7 @@
   #define MyAppVersion "1.0.0"
 #endif
 #define MyAppPublisher "Pixie Assistant"
-#define MyAppURL "https://github.com/dmanucharyan-del/pixie-voice-cursor"
+#define MyAppURL "https://github.com/PixieAiAssistant/pixie-voice-cursor"
 #define MyAppExeName "PixieFree.exe"
 
 ; Paths are relative to this .iss file: adjust them to your layout

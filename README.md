@@ -9,9 +9,9 @@
 **The free OpenAI Skydive alternative for Windows.** Tell your PC what to do, and Pixie clicks it for you.<br>
 No RTX 4090. No server to rent. No subscription.
 
-[**⬇ Download for Windows**](https://github.com/dmanucharyan-del/pixie-voice-cursor/releases/latest/download/PixieFreeSetup.exe) · [Set up in 3 steps](#a-child-could-set-it-up) · [What leaves your PC](#what-leaves-your-pc)
+[**⬇ Download for Windows**](https://github.com/PixieAiAssistant/pixie-voice-cursor/releases/latest/download/PixieFreeSetup.exe) · [Set up in 3 steps](#a-child-could-set-it-up) · [What leaves your PC](#what-leaves-your-pc)
 
-[![Release](https://img.shields.io/github/v/release/dmanucharyan-del/pixie-voice-cursor?label=release&color=7b61ff)](https://github.com/dmanucharyan-del/pixie-voice-cursor/releases/latest)
+[![Release](https://img.shields.io/github/v/release/PixieAiAssistant/pixie-voice-cursor?label=release&color=7b61ff)](https://github.com/PixieAiAssistant/pixie-voice-cursor/releases/latest)
 ![Price](https://img.shields.io/badge/price-%240-22c08a)
 ![Video memory](https://img.shields.io/badge/video%20memory-under%201%20GB-22c08a)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4)
@@ -39,7 +39,7 @@ No RTX 4090. No server to rent. No subscription.
 
 <img src="docs/images/3-setup.png" alt="Run the installer, paste a free key, talk" />
 
-1. Run **[PixieFreeSetup.exe](https://github.com/dmanucharyan-del/pixie-voice-cursor/releases/latest/download/PixieFreeSetup.exe)** and pick your language.
+1. Run **[PixieFreeSetup.exe](https://github.com/PixieAiAssistant/pixie-voice-cursor/releases/latest/download/PixieFreeSetup.exe)** and pick your language.
 2. Press **Open Google AI Studio**, copy the free key, paste it. No bank card.
 3. Switch on **Cursor control** (about 150 MB, downloaded once) and press **Start**.
 
@@ -98,7 +98,7 @@ First she asks Windows itself (UI Automation), then reads the text on the screen
 <summary><b>Run from source</b></summary>
 
 ```
-git clone https://github.com/dmanucharyan-del/pixie-voice-cursor
+git clone https://github.com/PixieAiAssistant/pixie-voice-cursor
 cd pixie-voice-cursor/agent
 pip install -r requirements.txt
 python main.py
