@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Pixie Free has moved to github.com/PixieAiAssistant/pixie-voice-cursor. The app looks for updates at the new address.
+
 ## 1.0.0
 
 The first release of Pixie Free: the voice assistant for Windows without paid tiers, accounts or a licence key.
