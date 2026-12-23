@@ -1,0 +1,11 @@
+# Runtime dependencies of the Pixie client. Versions are pinned so the local
+# build and CI (Python 3.11, see .github/workflows/build.yml) produce the same exe.
+# google-genai: 2.14.0 is the version the Live API calls were tested on
+# (LiveConnectConfig, send_tool_response, send_realtime_input); moving to 3.x is a separate task.
+google-genai==2.14.0
+pyaudio==0.2.14
+mss==10.2.0
+Pillow==13.0.0
+pyperclip==1.11.0
+pyautogui==0.9.54
+customtkinter==6.0.0
