@@ -22,7 +22,7 @@ No RTX 4090. No server to rent. No subscription.
 
 </div>
 
-## Why people switch
+## Why Pixie
 
 | | |
 |---|---|
