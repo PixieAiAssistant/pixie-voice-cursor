@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.2
+
+* **When Google's limit for a voice model is used up, Pixie goes on at once with the other one** instead of trying the same model three times first. She keeps the end of the conversation, and returns to the model you chose by herself later.
+* If both models are used up, a message says so and when the daily limit starts anew; Pixie tries again every minute.
+
 ## 1.1.1
 
 - Finished steps are no longer done again. When one of several actions did not work, the ones after it used to run anyway, and then the whole plan was repeated: a message could be sent twice and a program opened three times. Now the rest waits for the failed step, and Pixie always sees what is already done.
