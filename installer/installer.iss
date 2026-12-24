@@ -21,7 +21,7 @@
 
 #define MyAppName "Pixie Free"
 #ifndef MyAppVersion
-  #define MyAppVersion "1.0.1"
+  #define MyAppVersion "1.1.0"
 #endif
 #define MyAppPublisher "Pixie Assistant"
 #define MyAppURL "https://github.com/PixieAiAssistant/pixie-voice-cursor"
