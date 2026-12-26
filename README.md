@@ -7,7 +7,7 @@
 ### Your voice. Her cursor. $0.
 
 **The free OpenAI Skydive alternative for Windows.** Tell your PC what to do, and Pixie clicks it for you.<br>
-No RTX 4090. No server to rent. No subscription.
+No server to rent. No subscription.
 
 [**⬇ Download for Windows**](https://github.com/PixieAiAssistant/pixie-voice-cursor/releases/latest/download/PixieFreeSetup.exe) · [Set up in 3 steps](#a-child-could-set-it-up) · [What leaves your PC](#what-leaves-your-pc)
 
